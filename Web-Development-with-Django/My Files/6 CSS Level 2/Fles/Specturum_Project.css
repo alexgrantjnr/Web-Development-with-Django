@@ -1,0 +1,47 @@
+h1{
+    text-align: center;
+    text-shadow: gray 10px 10px 10px;
+}
+
+.spectrum_table{
+    margin-left: auto;
+    margin-right: auto;
+    border: 3px solid white ;
+}
+
+td{
+    height: 300px;
+    width: 150px;
+    border: 6px solid white;
+}   
+
+#spectrum_heading {
+   font-family: 'LInternationaleRegular';
+   font-weight: normal;
+   font-style: normal;
+}
+
+#Spectrum_colour1{
+    background-color: rgb(218, 44, 56);
+}
+
+#Spectrum_colour2{
+    background-color: rgb(34, 111, 84);
+}
+    
+#Spectrum_colour3{
+    background-color: rgb(135, 195, 143);
+}
+#Spectrum_colour4{
+    background-color: rgb(244, 240, 187);
+}
+#Spectrum_colour5{
+    background-color: rgb(67, 41, 51);
+}
+
+#signeture{
+    font-family: 'StrikeNestRegular';
+   font-weight: normal;
+   font-style: normal;
+   font-size: 100px;
+}
