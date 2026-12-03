@@ -1,0 +1,32 @@
+.cotainer{
+    padding-bottom: 20px;
+}
+
+.exercise {
+    background: lightgray;
+    margin-top: 10px;
+    margin-left: 20px;
+    padding-bottom: 20px;
+}
+
+.exercise p{
+    font-size: 20px;
+}
+
+h1{
+    padding-top: 63px;
+    color: inherit;
+    font-size: 63px;
+}
+
+h1, h6{
+    margin: 25px;
+}
+
+.exercise p {
+    margin: 25px;
+}
+
+.P_container {
+    margin: 25px;
+}
